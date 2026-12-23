@@ -44,15 +44,15 @@ TitaniumNetwork is partnered and developed primarily by [Mercury Workshop](https
 - [libcurl.js](https://github.com/ading2210/libcurl.js)
 ##### Services (Flagship)
 - [InvisiProxy LTS](https://github.com/InvisiProxy/InvisiProxyLTS)
-- [anuraOS](https://github.com/MercuryWorkshop/anuraOS)
 - [Obsidian](https://github.com/titaniumnetwork-dev/Obsidian)
-- [Truffled](https://github.com/goodmeals/truffled)
+- [anuraOS](https://github.com/MercuryWorkshop/anuraOS)
 ##### Services (Partnered)
 - [DayDream X](https://gitlab.com/NightNetwork/DayDreamX)
-- [Space](https://gitlab.com/nightnetwork/Space)
+- [Space](https://gitlab.com/NightNetwork/Space)
 - [Fracital](https://github.com/Fracital/Fracital)
-- [Terbium](https://github.com/TerbiumOS/web-v2)
+- [Truffled](https://github.com/goodmeals/truffled)
 - [Kazwire](https://github.com/zachmb/newkazwire)
+- [Terbium](https://github.com/TerbiumOS/web-v2)
 
 #### Old
 - [Ultraviolet](https://github.com/titaniumnetwork-dev/Ultraviolet)
@@ -81,14 +81,14 @@ TitaniumNetwork is partnered and developed primarily by [Mercury Workshop](https
 
 ### Services
 #### Flagships
-- [InvisiProxy LTS](https://invisiproxy.com)
-- [anuraOS](https://anura.pro/)
+- [InvisiProxy LTS](https://invisiproxy.com/)
 - [Obsidian](https://playobsidian.com/)
-- [Truffled](https://truffled.lol)
+- [anuraOS](https://anura.pro/)
 
 #### Partnered
 - [DayDream X](https://daydreamx.pro/)
 - [Space](https://gointospace.app/)
-- [Fracital](https://fracit.al)
-- [Terbium](https://terbiumon.top/)
+- [Fracital](https://fracit.al/)
+- [Truffled](https://truffled.lol/)
 - [Kazwire](https://kazwire.com/)
+- [Terbium](https://terbiumon.top/)
